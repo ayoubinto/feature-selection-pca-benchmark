@@ -1,0 +1,4 @@
+feature_1,feature_2,correlation,absolute_correlation
+word_freq_857,word_freq_415,0.9960660509313944,0.9960660509313944
+word_freq_857,word_freq_direct,0.848020708618814,0.848020708618814
+word_freq_415,word_freq_direct,0.8453591164400025,0.8453591164400025

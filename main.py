@@ -1,40 +1,44 @@
 from src.data_loader import load_data
-from src.eda import (
-    explore_structure,
-    explore_features,
-    explore_data_quality,
-    explore_conflicting_duplicates,
-    explore_class_distribution,
-    explore_descriptive_statistics,
-    explore_outlieurs,
-    explore_correlations,
-    explore_high_correlations,
-    explore_feature_variability
-)
+from src.preprocessing import clean_data, split_data
+from src.models import get_models
+from src.evaluation import evaluate_models
+from src.feature_selection import run_feature_selection
+from src.pca import run_pca
+from src.benchmark import run_benchmark
+from src.interpretability import analyze_interpretability
 
 
 def main():
-    X , y = load_data()
-    
-    #explore_structure(X,y)
 
-    #explore_features(X)
+    X, y = load_data()
 
-    #explore_data_quality(X,y)
-    
-    #explore_conflicting_duplicates(X,y)
+    X, y = clean_data(X, y)
 
-    #explore_class_distribution(y)
+    X_train, X_test, y_train, y_test = split_data(X, y)
 
-    #explore_descriptive_statistics(X)
+    # Phase 4: Baseline
+    evaluate_models(
+        get_models(),
+        X_train,
+        y_train,
+        approach="baseline"
+    )
 
-    #explore_outlieurs(X)
-    
-    #explore_correlations(X)
+    # Phase 5: Feature Selection
+    run_feature_selection(X_train, y_train)
 
-    #explore_high_correlations(X)
+    # Phase 6: PCA
+    run_pca(X_train, y_train)
 
-    explore_feature_variability(X)
+    # Phase 7: Final benchmark
+    run_benchmark(
+        X_train, X_test,
+        y_train, y_test
+    )
+
+    # Interpretability
+    analyze_interpretability()
+
 
 if __name__ == "__main__":
     main()

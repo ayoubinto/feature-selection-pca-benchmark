@@ -1,0 +1,181 @@
+model,method,feature
+XGBoost,random_forest_importance,word_freq_address
+XGBoost,random_forest_importance,word_freq_all
+XGBoost,random_forest_importance,word_freq_our
+XGBoost,random_forest_importance,word_freq_over
+XGBoost,random_forest_importance,word_freq_remove
+XGBoost,random_forest_importance,word_freq_internet
+XGBoost,random_forest_importance,word_freq_order
+XGBoost,random_forest_importance,word_freq_mail
+XGBoost,random_forest_importance,word_freq_receive
+XGBoost,random_forest_importance,word_freq_will
+XGBoost,random_forest_importance,word_freq_people
+XGBoost,random_forest_importance,word_freq_free
+XGBoost,random_forest_importance,word_freq_business
+XGBoost,random_forest_importance,word_freq_email
+XGBoost,random_forest_importance,word_freq_you
+XGBoost,random_forest_importance,word_freq_credit
+XGBoost,random_forest_importance,word_freq_your
+XGBoost,random_forest_importance,word_freq_000
+XGBoost,random_forest_importance,word_freq_money
+XGBoost,random_forest_importance,word_freq_hp
+XGBoost,random_forest_importance,word_freq_hpl
+XGBoost,random_forest_importance,word_freq_george
+XGBoost,random_forest_importance,word_freq_650
+XGBoost,random_forest_importance,word_freq_labs
+XGBoost,random_forest_importance,word_freq_85
+XGBoost,random_forest_importance,word_freq_technology
+XGBoost,random_forest_importance,word_freq_1999
+XGBoost,random_forest_importance,word_freq_pm
+XGBoost,random_forest_importance,word_freq_meeting
+XGBoost,random_forest_importance,word_freq_re
+XGBoost,random_forest_importance,word_freq_edu
+XGBoost,random_forest_importance,char_freq_;
+XGBoost,random_forest_importance,char_freq_(
+XGBoost,random_forest_importance,char_freq_left_bracket
+XGBoost,random_forest_importance,char_freq_!
+XGBoost,random_forest_importance,char_freq_$
+XGBoost,random_forest_importance,char_freq_#
+XGBoost,random_forest_importance,capital_run_length_average
+XGBoost,random_forest_importance,capital_run_length_longest
+XGBoost,random_forest_importance,capital_run_length_total
+Random Forest,rfe,word_freq_3d
+Random Forest,rfe,word_freq_our
+Random Forest,rfe,word_freq_over
+Random Forest,rfe,word_freq_remove
+Random Forest,rfe,word_freq_internet
+Random Forest,rfe,word_freq_will
+Random Forest,rfe,word_freq_addresses
+Random Forest,rfe,word_freq_free
+Random Forest,rfe,word_freq_business
+Random Forest,rfe,word_freq_credit
+Random Forest,rfe,word_freq_your
+Random Forest,rfe,word_freq_font
+Random Forest,rfe,word_freq_000
+Random Forest,rfe,word_freq_hp
+Random Forest,rfe,word_freq_hpl
+Random Forest,rfe,word_freq_george
+Random Forest,rfe,word_freq_650
+Random Forest,rfe,word_freq_lab
+Random Forest,rfe,word_freq_telnet
+Random Forest,rfe,word_freq_data
+Random Forest,rfe,word_freq_415
+Random Forest,rfe,word_freq_85
+Random Forest,rfe,word_freq_technology
+Random Forest,rfe,word_freq_1999
+Random Forest,rfe,word_freq_pm
+Random Forest,rfe,word_freq_direct
+Random Forest,rfe,word_freq_cs
+Random Forest,rfe,word_freq_meeting
+Random Forest,rfe,word_freq_original
+Random Forest,rfe,word_freq_project
+Random Forest,rfe,word_freq_re
+Random Forest,rfe,word_freq_edu
+Random Forest,rfe,word_freq_conference
+Random Forest,rfe,char_freq_;
+Random Forest,rfe,char_freq_!
+Random Forest,rfe,char_freq_$
+Random Forest,rfe,char_freq_#
+Random Forest,rfe,capital_run_length_average
+Random Forest,rfe,capital_run_length_longest
+Random Forest,rfe,capital_run_length_total
+SVM,rfe,word_freq_3d
+SVM,rfe,word_freq_our
+SVM,rfe,word_freq_over
+SVM,rfe,word_freq_remove
+SVM,rfe,word_freq_internet
+SVM,rfe,word_freq_will
+SVM,rfe,word_freq_addresses
+SVM,rfe,word_freq_free
+SVM,rfe,word_freq_business
+SVM,rfe,word_freq_credit
+SVM,rfe,word_freq_your
+SVM,rfe,word_freq_font
+SVM,rfe,word_freq_000
+SVM,rfe,word_freq_hp
+SVM,rfe,word_freq_hpl
+SVM,rfe,word_freq_george
+SVM,rfe,word_freq_650
+SVM,rfe,word_freq_lab
+SVM,rfe,word_freq_telnet
+SVM,rfe,word_freq_data
+SVM,rfe,word_freq_415
+SVM,rfe,word_freq_85
+SVM,rfe,word_freq_technology
+SVM,rfe,word_freq_1999
+SVM,rfe,word_freq_pm
+SVM,rfe,word_freq_direct
+SVM,rfe,word_freq_cs
+SVM,rfe,word_freq_meeting
+SVM,rfe,word_freq_original
+SVM,rfe,word_freq_project
+SVM,rfe,word_freq_re
+SVM,rfe,word_freq_edu
+SVM,rfe,word_freq_conference
+SVM,rfe,char_freq_;
+SVM,rfe,char_freq_!
+SVM,rfe,char_freq_$
+SVM,rfe,char_freq_#
+SVM,rfe,capital_run_length_average
+SVM,rfe,capital_run_length_longest
+SVM,rfe,capital_run_length_total
+Logistic Regression,anova,word_freq_make
+Logistic Regression,anova,word_freq_all
+Logistic Regression,anova,word_freq_our
+Logistic Regression,anova,word_freq_over
+Logistic Regression,anova,word_freq_remove
+Logistic Regression,anova,word_freq_internet
+Logistic Regression,anova,word_freq_order
+Logistic Regression,anova,word_freq_mail
+Logistic Regression,anova,word_freq_receive
+Logistic Regression,anova,word_freq_people
+Logistic Regression,anova,word_freq_addresses
+Logistic Regression,anova,word_freq_free
+Logistic Regression,anova,word_freq_business
+Logistic Regression,anova,word_freq_email
+Logistic Regression,anova,word_freq_you
+Logistic Regression,anova,word_freq_credit
+Logistic Regression,anova,word_freq_your
+Logistic Regression,anova,word_freq_000
+Logistic Regression,anova,word_freq_money
+Logistic Regression,anova,word_freq_hp
+Logistic Regression,anova,word_freq_hpl
+Logistic Regression,anova,word_freq_george
+Logistic Regression,anova,word_freq_650
+Logistic Regression,anova,word_freq_lab
+Logistic Regression,anova,word_freq_labs
+Logistic Regression,anova,word_freq_telnet
+Logistic Regression,anova,word_freq_data
+Logistic Regression,anova,word_freq_85
+Logistic Regression,anova,word_freq_technology
+Logistic Regression,anova,word_freq_1999
+Logistic Regression,anova,word_freq_pm
+Logistic Regression,anova,word_freq_meeting
+Logistic Regression,anova,word_freq_original
+Logistic Regression,anova,word_freq_project
+Logistic Regression,anova,word_freq_re
+Logistic Regression,anova,word_freq_edu
+Logistic Regression,anova,char_freq_!
+Logistic Regression,anova,char_freq_$
+Logistic Regression,anova,capital_run_length_longest
+Logistic Regression,anova,capital_run_length_total
+KNN,rfe,word_freq_3d
+KNN,rfe,word_freq_remove
+KNN,rfe,word_freq_free
+KNN,rfe,word_freq_000
+KNN,rfe,word_freq_hp
+KNN,rfe,word_freq_hpl
+KNN,rfe,word_freq_george
+KNN,rfe,word_freq_lab
+KNN,rfe,word_freq_telnet
+KNN,rfe,word_freq_415
+KNN,rfe,word_freq_85
+KNN,rfe,word_freq_cs
+KNN,rfe,word_freq_meeting
+KNN,rfe,word_freq_re
+KNN,rfe,word_freq_edu
+KNN,rfe,word_freq_conference
+KNN,rfe,char_freq_$
+KNN,rfe,char_freq_#
+KNN,rfe,capital_run_length_average
+KNN,rfe,capital_run_length_longest

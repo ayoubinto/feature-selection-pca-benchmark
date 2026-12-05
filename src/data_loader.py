@@ -8,4 +8,9 @@ def load_data():
     X = spambase.data.features
     y = spambase.data.targets
 
+    # Compatibility with XGBoost
+    X = X.rename(columns={
+        "char_freq_[": "char_freq_left_bracket"
+    })
+
     return X,y
